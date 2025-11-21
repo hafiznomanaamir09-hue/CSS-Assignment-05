@@ -1,0 +1,30 @@
+li {
+    list-style: none;
+    display: inline;
+    color: white;
+    margin-right: 20px;  
+}
+ul {
+    background-color: rgb(50, 49, 49);
+    padding-top: 10px;
+    padding-bottom: 23px;
+    padding-left: 10px;
+    margin: 0px;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+p {
+    padding-left: 20px;
+    margin: 0px;
+    padding-bottom: 30px;
+}
+div {
+    background-color: rgb(240, 240, 240);
+}
+h1 {
+    margin: 0px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
